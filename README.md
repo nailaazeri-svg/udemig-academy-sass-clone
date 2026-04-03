@@ -72,7 +72,6 @@ udemig-academy-sass-clone/
 ├── screen2.png
 ├── screen3.png
 └── screen4.png
------------
 
 ## 🔥 What was improved?
 
