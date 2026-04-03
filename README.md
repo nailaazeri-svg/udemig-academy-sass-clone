@@ -32,12 +32,9 @@ It is created for learning and practicing modern frontend development.
 
 ---
 
-## 🛠️ Technologies Used
-
-- HTML5  
-- SCSS (SASS)  
-- CSS3  
-- Font Awesome  
+![HTML5](https://img.shields.io/badge/HTML5-orange?logo=html5&logoColor=white)
+![SCSS](https://img.shields.io/badge/SCSS-pink?logo=sass&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-blue?logo=css3&logoColor=white)
 
 ---
 
