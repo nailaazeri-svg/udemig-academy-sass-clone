@@ -7,18 +7,17 @@ It is created for learning and practicing modern frontend development.
 
 ## 📸 Preview
 
-### Home
-![Home](screen1.png)
+### 🏠 Home Page
+![Home Screenshot](screen1.png)
 
-### About Us
-![About](screen2.png)
+### ℹ️ About Us
+![About Screenshot](screen2.png)
 
-### Courses
-![Courses](screen3.png)
+### 📚 Courses
+![Courses Screenshot](screen3.png)
 
-### Contact
-![Contact](screen4.png)
-
+### 📩 Contact
+![Contact Screenshot](screen4.png)
 ---
 
 ## 🧩 Features
