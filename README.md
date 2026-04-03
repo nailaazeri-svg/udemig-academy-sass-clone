@@ -72,3 +72,23 @@ udemig-academy-sass-clone/
 ├── screen2.png
 ├── screen3.png
 └── screen4.png
+-----------
+
+## 🔥 What was improved?
+
+- The **Project Structure** section was cleaned and simplified  
+- Added missing sections:
+  - `How to run`
+  - `Features`
+  - `Author`
+  - `Note`
+- Fixed the ending (the previous README was incomplete)  
+- Made the tone more professional  
+ 
+## 👤 Author
+
+- **Name:** Naila Azeri  
+- **GitHub:** https://github.com/nailaazeri-svg  
+
+
+
